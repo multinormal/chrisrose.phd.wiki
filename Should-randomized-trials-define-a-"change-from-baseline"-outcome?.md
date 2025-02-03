@@ -21,12 +21,12 @@ Some people describe the effect measure for a randomized trial that uses a chang
 
 ## Why do the two definitions estimate the same treatment effect?
 
-Consider the outcome for a participant randomized to the intervention arm, and their potential outcome had they been randomized to the control arm. We will denote the baseline value as $y_1$ and the post-treatment value as $y_2 = y_1 + d$ (where $d$ is the baseline to post-treatment change), and the treatment effect as $t$. The following table summarizes the two outcomes for the participant and the treatment effect estimated by a linear model for the two outcome definitions. The table shows two equivalent rows for the change from baseline definition, one in which the post-treatment value is written simply as $y_2$, and one in which it is written as $y_1+d$. 
+Consider the outcome for a participant randomized to the control arm, and their potential outcome had they been randomized to the intervention arm. We will denote the baseline value as $y_1$ and the post-treatment value as $y_2 = y_1 + d$ (where $d$ is the change from baseline), and the treatment effect as $t$. The following table summarizes the two outcomes for the participant and the treatment effect estimated by a linear model for the two outcome definitions. The table shows two equivalent rows for the change from baseline definition, one in which the post-treatment value is written simply as $y_2$, and one in which it is written as $y_1+d$. 
 
-| Outcome definition   | Intervention arm outcome | Control arm outcome | Treatment effect                                    |
-| :------------------- | :----------------------- | :------------------ | :---------------------------------------------------|
-| Post-treatment value | $y_2 + t$                | $y_2$               | $y_2 + t - y_2 = t$                                 |
-| Change from baseline | $(y_2 - y_1) + t$        | $y_2 - y_1$         | $(y_2 - y_1) + t - (y_2 - y_1) = t$                 |
-| (equivalently)       | $((y_1 + d) - y_1) + t$  | $(y_1 + d) - y_1$   | $((y_1 + d) - y_1) + t - ((y_1 + d) - y_1) = t$     |
+| Outcome definition   | Control arm outcome | Intervention arm outcome | Treatment effect                                    |
+| :------------------- | :------------------ | :----------------------- | :---------------------------------------------------|
+| Post-treatment value | $y_2$               | $y_2 + t$                | $y_2 + t - y_2 = t$                                 |
+| Change from baseline | $y_2 - y_1$         | $(y_2 - y_1) + t$        | $(y_2 - y_1) + t - (y_2 - y_1) = t$                 |
+| (equivalently)       | $(y_1 + d) - y_1$   | $((y_1 + d) - y_1) + t$  | $((y_1 + d) - y_1) + t - ((y_1 + d) - y_1) = t$     |
 
 Notice that, whichever definition is used, the treatment effect is $t$. The treatment effect $t$ has the same interpretation for both definitions of the outcome.
