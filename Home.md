@@ -1,1 +1,2 @@
-[Should randomized trials define a "change from baseline" outcome?](https://github.com/multinormal/chrisrose.phd/wiki/Should-randomized-trials-define-a-%22change-from-baseline%22-outcome%3F)
+* [Are confidence intervals always symmetrical about their point estimates?](https://github.com/multinormal/chrisrose.phd/wiki/Are-confidence-intervals-always-symmetrical-about-their-point-estimates%3F)
+* [Should randomized trials define a "change from baseline" outcome?](https://github.com/multinormal/chrisrose.phd/wiki/Should-randomized-trials-define-a-%22change-from-baseline%22-outcome%3F)
