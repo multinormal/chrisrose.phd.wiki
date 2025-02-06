@@ -15,7 +15,9 @@ It's worth stating the only property that a 95% confidence interval is required 
 
 ## A common example of an asymmetrical confidence interval
 
-Effect measures that are ratios (e.g., odds ratio, risk ratio, rate ratio, hazard ratio) are typically estimated on a log scale (e.g., the log risk scale). Two-sided Wald-type confidence intervals (see below) for such effect measures are typically computed on the log scale. A two-sided Wald-type confidence interval that is computed on the “original scale” (here, the log scale), is guaranteed to be symmetrical about the point estimate (see below). However, it can be easier to interpret ratios rather than log ratios, so the point estimate and the Wald-type confidence interval limits are typically transformed from the log scale to the ratio scale via exponentiation. The exponential function is nonlinear, and this nonlinearity induces some degree of asymmetry in the confidence interval about the point estimate on the ratio scale.
+Effect measures that are ratios (e.g., odds ratio, risk ratio, rate ratio, hazard ratio) are typically estimated on a log scale (e.g., the log risk scale). Two-sided Wald-type confidence intervals (see below) for such effect measures are typically computed on the log scale. A two-sided Wald-type confidence interval that is computed on the “original scale” (here, the log scale), is guaranteed to be symmetrical about the point estimate (see below).
+
+It can be easier to interpret ratios rather than log ratios, so the point estimate and the Wald-type confidence interval limits are typically transformed from the log scale to the ratio scale via exponentiation. The exponential function is nonlinear, and this nonlinearity induces some degree of asymmetry in the confidence interval about the point estimate on the ratio scale.
 
 > [!NOTE]
 > This is not the only way to obtain a confidence interval for a ratio after having estimated a parameter on the log scale.
@@ -41,7 +43,9 @@ You will see criticism of the Wald-type confidence interval for estimating propo
 
 Yes. Wald-type confidence intervals are widely used because they are trivial to compute. This made them popular (and in most cases perhaps the only option) before computers could routinely be used for statistical work. Computers can calculate Wald-type confidence intervals very quickly, so Wald-type confidence intervals are still the most commonly-reported type of confidence interval.
 
-However, Wald-type confidence intervals are not perfect. They are based on a normal approximation (recall the magic 1.96 above), and in some cases this may result in confidence intervals that do not have the desired coverage probabilities. Depending on the situation, Wald-type confidence intervals can be too narrow (e.g., a 95% interval might only have 90% coverage) or too wide (e.g., a 95% interval might have 98% coverage). Depending on the application, sub- or super-nominal coverage may be helpful or harmful.
+Wald-type confidence intervals are not perfect. They are based on a normal approximation (recall the magic 1.96 above), and in some cases this may result in confidence intervals that do not have the desired coverage probabilities.
+
+Depending on the situation, Wald-type confidence intervals can be too narrow (e.g., a 95% interval might only have 90% coverage) or too wide (e.g., a 95% interval might have 98% coverage). Depending on the application, sub- or super-nominal coverage may be helpful or harmful.
 
 Many methods for computing confidence intervals exist. Among these are bootstrapping and profile likelihood.
 
