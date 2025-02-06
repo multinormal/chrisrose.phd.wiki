@@ -13,6 +13,12 @@ It's worth stating the only property that a 95% confidence interval is required 
 
 Effect measures that are ratios (e.g., odds ratio, risk ratio, rate ratio, hazard ratio) are typically estimated on a log scale (e.g., the log risk scale). Two-sided Wald-type confidence intervals (see below) for such effect measures are typically computed on the log scale. A two-sided Wald-type confidence interval that is computed on the “original scale” (here, the log scale), is guaranteed to be symmetrical about the point estimate (see below). However, it can be easier to interpret ratios rather than log ratios, so the point estimate and the Wald-type confidence interval limits are typically transformed from the log scale to the ratio scale via exponentiation. The exponential function is nonlinear, and this nonlinearity induces some degree of asymmetry in the confidence interval about the point estimate on the ratio scale.
 
+> [!NOTE]
+> This is not the only way to obtain a confidence interval for a ratio after having estimated a parameter on the log scale.
+> Another approach is to transform the standard error that is estimated on the log scale to the ratio scale (e.g., using the
+> delta method), and then use the transformed standard error to compute a Wald-type confidence interval for the ratio. This
+> **will** give a symmetrical confidence interval. 
+
 ## What is a Wald-type confidence interval?
 
 If you have been taught how to compute a 95% confidence interval, you probably already know the answer to this question. A two-sided Wald-type confidence interval is computed as $\hat{x} ± 1.96 \times \mathrm{SE}$, where $\hat{x}$ is the point estimate, $\mathrm{SE}$ is the standard error of the estimate, and 1.96 is a critical value ("magic number") for the normal distribution that ensures that the 95% confidence interval has the desired 95% coverage or better.
