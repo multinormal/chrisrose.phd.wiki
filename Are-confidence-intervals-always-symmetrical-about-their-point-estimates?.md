@@ -68,4 +68,4 @@ Like bootstrapping, profile likelihood is attractive when you cannot rely on the
 > [!NOTE]
 > In more complex scenarios, a likelihood function can have more than one maximum. You can imagine that this can make it more challenging
 > to construct a confidence interval (e.g., perhaps we would want to construct multiple intervals, one for each maximum), as well as 
-> to interpret the results of such a study.
+> to interpret such a result.
