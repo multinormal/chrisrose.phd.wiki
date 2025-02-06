@@ -3,6 +3,10 @@ Confidence intervals are used to express the degree to which the play of chance 
 It's worth stating the only property that a 95% confidence interval is required to have: **a 95% confidence interval is an interval obtained from a procedure that, if repeated 100 times, is _expected_ to produce 95 intervals that contain the true value of a parameter of interest, and 5 that do not**. Note that this does not require a confidence interval to be symmetrical about its point estimate.
 
 > [!NOTE]
+> A common minunderstanding is that the true value of a parameter has some probability of being within a particular confidence interval.
+> This is not true. A confidence interval either contains or does not contain the true value.
+
+> [!NOTE]
 > Some people misinterpret confidence intervals as having the property that values of the parameter near the ends of the 
 > interval are less "likely" than values close to the point estimate. This interpretation can be true in some sense for confidence
 > intervals computed using certain methods. However, confidence intervals are not required to have this property, so it is probably
