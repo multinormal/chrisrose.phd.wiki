@@ -57,6 +57,11 @@ Parameters are often estimated using a procedure called maximum likelihood. Maxi
 
 * If the likelihood function decreases quickly as the candidate value is changed from the maximum likelihood estimate, then this suggests that the maximum likelihood estimate of the parameter is very likely to have generated the data, while other values are much less likely to have done so. In other words, the parameter has been estimated very precisely. In this scenario the confidence interval would be narrow.
 
-The Wald-type confidence interval can be viewed as an approximation of the shapre of the likelihood function around its maximum. However, it is possible to study ("profile") the actual shape of the function around its maximum, and use this to construct a confidence interval without making the normal assumption. Such a confidence interval is not guaranteed to be symmetrical because the likelihood function is not guaranteed to be symmetrical.
+The Wald-type confidence interval can be viewed as an approximation of the shape of the likelihood function around its maximum. However, it is possible to study ("profile") the actual shape of the function around its maximum, and use this to construct a confidence interval without making the normal assumption. Such a confidence interval is not guaranteed to be symmetrical because the likelihood function is not guaranteed to be symmetrical.
 
 Like bootstrapping, profile likelihood is attractive when you cannot rely on the normal assumption used by the Wald-type confidence interval, particularly in the case of small data sets. Profile likelihood is less flexible than the bootstapping method because it requires you to use maximum likelihood estimation (though in practice this is often the case); bootstrapping can be used with any estimation method. Profile likelihood is generally less well supported in statistical software than bootstrapping.
+
+> [!NOTE]
+> In more complex scenarios, a likelihood function can have more than one maximum. You can imagine that this can make it more complex
+> to construct a confidence interval (e.g., perhaps we would want to construct multiple intervals, one for each maximum), as well as 
+> interpreting the results of such a study.
