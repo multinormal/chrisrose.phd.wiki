@@ -51,7 +51,7 @@ Unlike the Wald-type confidence interval, bootstrapping does not rely on a norma
 
 You may be sceptical of the method because it appears to reuse the same data and get "something for free". However, if it is possible to use one data set to compute a confidence interval using Wald's procedure , why should it be impossible to use one data set to compute a confidence interval using a different procedure?
 
-Bootstrapping is attractive when you cannot rely on the normal assumption used by the Wald-type confidence interval, and deriving an analytical expression for the confidence interval you need is difficult or impossible. The disadvantage of the method is that it can require a lot of computer time. Computers are now very fast, which does mitigate this disadvantage, but bootstrapping can still slow down analysis work.
+Bootstrapping is attractive when you cannot rely on the normal assumption used by the Wald-type confidence interval, and deriving an analytical expression for the confidence interval you need is difficult or impossible. The disadvantage of the method is that it can require a lot of computation. Computers are now very fast, which does mitigate this disadvantage, but bootstrapping can still slow down analysis work.
 
 ### Profile likelihood
 
