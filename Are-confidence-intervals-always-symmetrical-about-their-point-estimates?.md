@@ -1,10 +1,10 @@
-Confidence intervals are used to express the degree to which the play of chance could have influenced an estimate of some parameter (e.g., a treatment effect). Many people are taught, or develop the intuition, that confidence intervals are symmetrical about their point estimates (in other words, that the point estimate is always halfway between the lower and upper limit of its confidence interval). This is not true.
+Confidence intervals are used to express the degree to which the play of chance could have influenced an estimate of some parameter (e.g., a treatment effect). Many people are taught, or develop the intuition, that confidence intervals are symmetrical about their point estimates (in other words, that the point estimate is always halfway between the lower and upper limit of its confidence interval). This is not correct.
 
 It's worth stating the only property that a 95% confidence interval is required to have: **a 95% confidence interval is an interval obtained from a procedure that, if repeated 100 times, is _expected_ to produce 95 intervals that contain the true value of a parameter of interest, and 5 that do not**. Note that this does not require a confidence interval to be symmetrical about its point estimate.
 
 > [!NOTE]
 > A common minunderstanding is that the true value of a parameter has some probability of being within a particular confidence interval.
-> This is not true. A confidence interval either contains or does not contain the true value.
+> This is not correct. A confidence interval either contains or does not contain the true value.
 
 > [!NOTE]
 > Some people misinterpret confidence intervals as having the property that values of the parameter near the ends of the 
@@ -29,7 +29,7 @@ If you have been taught how to compute a 95% confidence interval, you probably a
 
 > [!NOTE]
 > Many people misinterpret the expression for a Wald-type confidence interval and the normal assumption behind it to mean that the true 
-> value of the parameter must be normally distributed around $\hat{x}$. This is not true. The true value of the parameter is fixed, and 
+> value of the parameter must be normally distributed around $\hat{x}$. This is not correct. The true value of the parameter is fixed, and 
 > does not follow any distribution. It is the confidence interval that follows some distribution: each time you repeat a study, the 
 > confidence interval you will compute will be different due to the play of chance. 
 
