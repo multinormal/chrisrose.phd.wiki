@@ -62,6 +62,6 @@ The Wald-type confidence interval can be viewed as an approximation of the shape
 Like bootstrapping, profile likelihood is attractive when you cannot rely on the normal assumption used by the Wald-type confidence interval, particularly in the case of small data sets. Profile likelihood is less flexible than the bootstapping method because it requires you to use maximum likelihood estimation (though in practice this is often the case); bootstrapping can be used with any estimation method. Profile likelihood is generally less well supported in statistical software than bootstrapping.
 
 > [!NOTE]
-> In more complex scenarios, a likelihood function can have more than one maximum. You can imagine that this can make it more complex
+> In more complex scenarios, a likelihood function can have more than one maximum. You can imagine that this can make it more challenging
 > to construct a confidence interval (e.g., perhaps we would want to construct multiple intervals, one for each maximum), as well as 
-> interpreting the results of such a study.
+> to interpret the results of such a study.
