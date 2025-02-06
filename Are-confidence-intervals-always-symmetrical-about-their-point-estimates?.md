@@ -61,6 +61,11 @@ You may be sceptical of the method because it appears to reuse the same data and
 
 Bootstrapping is attractive when you cannot rely on the normal assumption used by the Wald-type confidence interval, and deriving an analytical expression for the confidence interval you need is difficult or impossible. The disadvantage of the method is that it can require a lot of computation. Computers are now very fast, which does mitigate this disadvantage, but bootstrapping can still slow down analysis work.
 
+> [!NOTE]
+> Bootstrapping relies on resampling, in which each resampled data set contains observations selected randomly from the original data.
+> If the bootstrapping procedure is performed more than once using different resamplings, a different confidence interval will be computed.
+> This is obviously undesirable, so it is important to prespecify how the resampling will be done to ensure that you cannot simply choose a resampling that gives you a convenient result. The following method, profile likelihood, does not have this problem.
+
 ### Profile likelihood
 
 Parameters are often estimated using a procedure called maximum likelihood. Maximum likelihood estimates a parameter of interest by finding the value of the parameter that maximizes a likelihood function. The likelihood function is computed from your data and a candidate value of your parameter, and measures how likely it would be for the candidate value to have generated your data. The shape of the likelihood function around its maximum can be used to construct a confidence interval:
