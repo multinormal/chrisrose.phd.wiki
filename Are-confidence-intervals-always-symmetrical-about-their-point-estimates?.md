@@ -2,6 +2,13 @@ Confidence intervals are used to express the degree to which the play of chance 
 
 It's worth stating the only property that a 95% confidence interval is required to have: **a 95% confidence interval is an interval obtained from a procedure that, if repeated 100 times, is _expected_ to produce 95 intervals that contain the true value of a parameter of interest, and 5 that do not**. Note that this does not require a confidence interval to be symmetrical about its point estimate.
 
+> [!NOTE]
+> Some people misinterpret confidence intervals as having the property that values of the parameter near the ends of the 
+> interval are less "likely" than values close to the point estimate. This interpretation can be true in some sense for confidence
+> intervals computed using certain methods. However, confidence intervals are not required to have this property, so it is probably
+> sensible to avoid this way of thinking about confidence intervals unless you are being mathematically precise in how
+> you apply this interpretation, and to which kinds of confidence intervals.
+
 ## A common example of an asymmetrical confidence interval
 
 Effect measures that are ratios (e.g., odds ratio, risk ratio, rate ratio, hazard ratio) are typically estimated on a log scale (e.g., the log risk scale). Two-sided Wald-type confidence intervals (see below) for such effect measures are typically computed on the log scale. A two-sided Wald-type confidence interval that is computed on the “original scale” (here, the log scale), is guaranteed to be symmetrical about the point estimate (see below). However, it can be easier to interpret ratios rather than log ratios, so the point estimate and the Wald-type confidence interval limits are typically transformed from the log scale to the ratio scale via exponentiation. The exponential function is nonlinear, and this nonlinearity induces some degree of asymmetry in the confidence interval about the point estimate on the ratio scale.
@@ -9,6 +16,12 @@ Effect measures that are ratios (e.g., odds ratio, risk ratio, rate ratio, hazar
 ## What is a Wald-type confidence interval?
 
 If you have been taught how to compute a 95% confidence interval, you probably already know the answer to this question. A two-sided Wald-type confidence interval is computed as $\hat{x} ± 1.96 \times \mathrm{SE}$, where $\hat{x}$ is the point estimate, $\mathrm{SE}$ is the standard error of the estimate, and 1.96 is a critical value ("magic number") for the normal distribution that ensures that the 95% confidence interval has the desired 95% coverage or better.
+
+> [!NOTE]
+> Many people misinterpret the expression for a Wald-type confidence interval and the normal assumption behind it to mean that the true 
+> value of the parameter must be normally distributed around $\hat{x}$. This is not true. The true value of the parameter is fixed, and 
+> does not follow any distribution. It is the confidence interval that follows some distribution: each time you repeat a study, the 
+> confidence interval you will compute will be different due to the play of chance. 
 
 Two-sided Wald-type confidence intervals are guaranteed to be symmetrical because of the ± in the expression above: the confidence interval extends the same distance below and above the point estimate. However, this symmetry is lost if we transform the confidence interval to another scale using a nonlinear function, as is common when estimating ratios.
 
