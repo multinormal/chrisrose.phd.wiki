@@ -20,8 +20,8 @@ Effect measures that are ratios (e.g., odds ratio, risk ratio, rate ratio, hazar
 > [!NOTE]
 > This is not the only way to obtain a confidence interval for a ratio after having estimated a parameter on the log scale.
 > Another approach is to transform the standard error that is estimated on the log scale to the ratio scale (e.g., using the
-> delta method), and then use the transformed standard error to compute a Wald-type confidence interval for the ratio. This
-> **will** give a symmetrical confidence interval. 
+> delta method), and then use the transformed standard error to compute a Wald-type confidence interval on the ratio scale. This
+> **will** give a symmetrical confidence interval on the ratio scale. 
 
 ## What is a Wald-type confidence interval?
 
